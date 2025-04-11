@@ -15,7 +15,6 @@ Welcome to the project-wiki! Here you will find some documentation and an overvi
 
 ## Content
 
-- [Class Diagram](ClassDiagram)
 - [Database Diagram](DatabaseDiagram)
 - [Database Access](DatabaseAccess)
 - [Swagger Documentation](SwaggerDocumentation)
