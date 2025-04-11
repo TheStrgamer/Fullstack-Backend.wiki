@@ -1,3 +1,3 @@
 # Swagger documentation
 
-View the swagger documentation by heading over to "link her" while the backend is running?
+View the swagger documentation by starting the backend and head to http://localhost:8080/swagger-ui/index.html .
