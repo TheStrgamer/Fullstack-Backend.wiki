@@ -1,2 +1,2 @@
 # Database access
-Credentials needed to access the backend database
+For database access
