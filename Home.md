@@ -15,9 +15,9 @@ Velkommen til prosjekt-wikien! Her finner du litt dokumentasjon og oversikt over
 
 ## Innhold
 
-- [ClassDiagram](Class Diagram)
-- [DatabaseDiagram](Database Diagram)
-- [DatabaseAccess](Database Access)
-- [SwaggerDocumentation](Swagger Documentation)
-- [TestCoverage](Test Coverage)
-- [TestUsers](Test Users)
+- [Class Diagram](ClassDiagram)
+- [Database Diagram](DatabaseDiagram)
+- [Database Access](DatabaseAccess)
+- [Swagger Documentation](SwaggerDocumentation)
+- [Test Coverage](TestCoverage)
+- [Test Users](TestUsers)
