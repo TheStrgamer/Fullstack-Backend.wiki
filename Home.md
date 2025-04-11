@@ -17,5 +17,5 @@ Velkommen til prosjekt-wikien! Her finner du litt dokumentasjon og oversikt over
 
 - [Databasediagram](Databasediagram)
 - [Klassediagram](Klassediagram)
-- [Testdekning](Testdekning)
 - [Swaggerdokumentasjon](Swaggerdokumentasjon)
+- [Testdekning](Testdekning)
