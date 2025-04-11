@@ -1,6 +1,6 @@
 # Grønttorget – Fullstack Marketplace
 
-Welcome to the project-wiki! Here you will find some documentation and an overview of the project.
+Welcome to the project-wiki! Here you will find some documentation and an overview of our voluntary project in IDATT2105 Full-stack application development.
 
 ---
 
