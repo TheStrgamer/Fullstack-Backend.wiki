@@ -1,10 +1,10 @@
 # Grønttorget – Fullstack Marketplace
 
-Velkommen til prosjekt-wikien! Her finner du litt dokumentasjon og oversikt over prosjektet.
+Welcome to the project-wiki! Here you will find some documentation and an overview of the project.
 
 ---
 
-## Prosjektgruppe
+## Projectgroup
 
 - Jonas Reiher
 - Erlend Eide Zindel
@@ -13,7 +13,7 @@ Velkommen til prosjekt-wikien! Her finner du litt dokumentasjon og oversikt over
 
 ---
 
-## Innhold
+## Content
 
 - [Class Diagram](ClassDiagram)
 - [Database Diagram](DatabaseDiagram)
