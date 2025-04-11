@@ -9,4 +9,4 @@ Our test coverage of the frontend with cypress e2e tests:
 
 Our test coverage of the backend viewed with jacoco:
 
-<img width="1512" alt="Screenshot 2025-04-11 at 10 10 29" src="https://github.com/user-attachments/assets/c01981da-52f8-40ac-bffd-c90d985eb6a3" />
+<img width="983" alt="Screenshot 2025-04-11 at 10 10 50" src="https://github.com/user-attachments/assets/ab1651ca-dd78-487c-b9f6-a7ed8a5d8b87" />
